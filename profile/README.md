@@ -22,7 +22,8 @@
 
 <p align="center">
   <a href="https://www.spacemit.com/community/document">Documentation</a> •
-  <a href="https://forum.spacemit.com">Community</a>
+  <a href="https://forum.spacemit.com">Community</a> ·
+  <strong>Language:</strong> <a href="README.md">English</a> | <a href="README_zh.md">中文</a>
 </p>
 
 </div>
@@ -36,7 +37,7 @@ Founded in November 2021, we are a RISC-V architecture AI CPU chip company. We i
 > **Upstream-First Engineering**  
 > We actively contribute to open-source foundation projects. Both **K1** and **K3** are supported in **mainline Linux**, standard **GCC**, **LLVM**, and **Binutils**. No proprietary toolchains, no obsolete custom forks — standard distribution packages from Debian, Ubuntu, and Fedora work out of the box.
 
-For an overview of K1/K3 upstream support and open-source project status, see the [SpacemiT Open Source Upstream Summary](https://github.com/spacemit-com/.github/blob/main/README.md).
+For an overview of K1/K3 upstream support and open-source project status, see the [SpacemiT Open Source Upstream Summary](https://github.com/spacemit-com/.github/blob/main/profile/tasks/upstream-summary.md).
 
 ---
 
@@ -76,6 +77,20 @@ SpacemiT Robot SDK provides an integrated software stack for robotics developmen
 </tr>
 </table>
 
+### Find software by task
+
+| Explore | What you can do |
+| --- | --- |
+| [AI Agent applications (Yumeet, AI NAS)](tasks/ai-applications.md) | Install Yumeet on K3 with Bianbu, explore the AI NAS reference design, or find the avatar lip-sync component. |
+| [AI Robot development (Go2, ROS 2)](tasks/robot-development.md) | Find Go2 and drone examples, robot-arm reference designs, and ROS 2 packages in the Robot SDK. |
+| [AI models and inference tools](tasks/ai-development.md) | Explore vision and language model examples, AI SDK guidance, ONNX Runtime, llama.cpp and Triton. |
+| [K1/K3 board software and kernels](tasks/platform-integration.md) | Find Bianbu and Buildroot guides, BSP manifests, and board-specific kernel source. |
+| [Upstream support for K1/K3](tasks/upstream-source.md) | Check which K1/K3 changes Linux, U-Boot, OpenSBI and compiler projects have merged or are reviewing. |
+
+[Browse all spacemit-com repositories](https://github.com/orgs/spacemit-com/repositories) · [Browse spacemit-robotics repositories](https://github.com/orgs/spacemit-robotics/repositories)
+
+---
+
 ---
 
 <a href="https://www.spacemit.com">
@@ -100,3 +115,4 @@ Whether you are bringing up a custom board, packaging an operating system, or bu
 [Official Website](https://www.spacemit.com) • [Documentation](https://www.spacemit.com/community/document) • [Buy Hardware](https://shop.spacemit.com) • [Community Forum](https://forum.spacemit.com)
 
 </div>
+
