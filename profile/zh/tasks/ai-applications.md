@@ -1,19 +1,40 @@
-# AI Agent 应用（会议助手、AI NAS）
+# AI Agent 应用与参考方案
 
-在 K3 的 Bianbu 系统上安装「与会」并获取源码包，查看 AI NAS 的搭建方案，或复用数字人的口型同步组件。
+使用 BiBit 桌面智能体、安装本地 AI 应用，或在 Bianbu 上部署第三方 Agent。各指南列出了适用板卡、系统和获取方式。
 
-## 应用入口
+## 使用或扩展桌面智能体
 
-| 应用场景 | 先从这里开始 | 当前可见的获取方式 |
+| 任务 | 入口 |
+| --- | --- |
+| 第一次用 BiBit：开始对话、添加文件、查找工具 | [BiBit 快速上手](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/agentic/user_guide/quickstart.md) · [用户手册](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/agentic/user_guide/index.md) · [桌面客户端源码](https://github.com/spacemit-com/bibit) |
+| 开发 Agent OS，定位运行时、记忆、安全与桌面组件 | [Bianbu Agentic 架构与组件索引](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/agentic/index.md) · [主仓与配套源码版本](https://github.com/spacemit-com/bianbu-agentic) |
+| 为 BiBit 添加技能、插件或工具 | [Agent Hub](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/agentic/user_guide/agent-hub.md) · [公开技能目录](https://github.com/spacemit-com/bianbu-skill) · [能力管理工具](https://github.com/spacemit-com/agent-power-manager) |
+| 用 Web 界面管理多个 Agent | [点将 AgentForce 说明](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/agentforce.md)（指南列出的安装源目前限内部使用） |
+
+## 安装本地应用或搭建参考方案
+
+| 想做什么 | 使用指南 | 源码或获取方式 |
 | --- | --- | --- |
-| AI 会议助手（与会） | [与会安装与使用说明](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/yumeet.md) | 文档说明 K3 Bianbu 上的应用与 `apt source yumeet` 源码包获取方式；独立应用仓待确认 |
-| AI NAS | [AI NAS 参考方案](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/ainas.md) | 查看板型、镜像、BSP 与 AI SDK 方案；完整应用源码仓待确认 |
-| 数字人 | [model-zoo-avatar](https://github.com/spacemit-com/model-zoo-avatar) | 当前仓库提供音频驱动口型组件，不等同于完整数字人应用 |
+| 会议录音、转写、翻译与总结 | [与会 Yumeet](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/yumeet.md) | K3 Bianbu 应用；配置源码源后可用 `apt source yumeet` 获取源码包。 |
+| 用自己的文档建立本地问答知识库 | [知了 Zenow](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/zenow.md) | K3 Bianbu 桌面应用，软件包 `zenow`。 |
+| 把 PDF、Office 文档或图片转成 Markdown | [File2MD](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/file2md.md) | 桌面应用包 `file2md`。可在自己的程序中复用[文档转换组件](https://github.com/spacemit-com/model-zoo-file2md)。 |
+| 用自然语言查找视频片段 | [见智 Seewise](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/seewise.md) | K3 Bianbu 应用，支持本地视频与 RTSP 视频源。 |
+| 在开发板上搭建带本地推理的 NAS | [AI NAS 搭建方案](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/ainas.md) | K1/K3 系统镜像、存储服务与 AI 组件的搭建指南。 |
+| 试用模型或评估 K3 推理效果 | [SpacemiT AI Lab](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/ailab.md) | 指南提供云 K3 申请路径和本地安装方式。模型服务源码见 [ai-gateway](https://github.com/spacemit-com/ai-gateway)。 |
+| 并行分析多路视频 | [多路视频分析（YOLO Demo）](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/multi_stream_vision.md) | [视频分析示例源码](https://github.com/spacemit-com/multi-stream-vision) |
+| 同时转写多路音频 | [多路语音识别](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/multi_stream_asr.md) | 指南提供 `multi-stream-asr` 软件包及 Web、命令行用法。 |
 
-选择具体设备和系统版本后，按对应指南核对安装条件与所需组件。
+## 在 Bianbu 上部署第三方 Agent
 
-## 继续开发
+| 工具 | 用途 | 部署与源码 |
+| --- | --- | --- |
+| OpenClaw | 在 RISC-V 板上配置并使用 OpenClaw | [板端配置指南](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/openclaw.md) · [社区 RISC-V 移植仓](https://github.com/Astra20230303/openclaw-riscv64) |
+| Hermes Agent | 在终端中运行可调用工具的 Agent | [Bianbu 安装指南](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/hermes.md) · [上游仓库](https://github.com/NousResearch/hermes-agent) |
+| Claude Code | 在终端接入云端编程助手 | [Bianbu 配置指南](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/claude.md) |
+| DeepSeek Harness | 通过 Web 界面使用编程 Agent | [K3 Bianbu LXQt 部署指南](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/ds_harness.md) |
 
-- [集成 AI SDK、模型与推理组件](ai-development.md)
-- [开发机器人应用](robot-development.md)
-- [返回中文首页](../../README_zh.md)
+## 在自己的应用中复用 AI 能力
+
+数字人口型同步可直接从 [model-zoo-avatar](https://github.com/spacemit-com/model-zoo-avatar) 获取组件源码。视觉、语音和模型服务组件可从 [AI SDK](https://github.com/spacemit-com/ai-sdk) 组件清单进入。要在机器人上接入语音对话，可查看 [Omni Agent](https://github.com/spacemit-robotics/omni-agent)。
+
+[完整 AI Computer 方案目录](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/index.md) · [AI 模型示例与推理工具](ai-development.md) · [机器人示例与 ROS 2 软件包](robot-development.md) · [返回首页](../../README_zh.md)
