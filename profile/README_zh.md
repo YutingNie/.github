@@ -29,6 +29,12 @@
 
 ---
 
+### 关于进迭时空
+
+进迭时空成立于 2021 年 11 月，是一家基于 RISC-V 架构研发人工智能处理器的公司。我们自主研发全栈核心技术，提供终端 AI CPU、云端 AI CPU 和云端推理系统等芯片产品与计算系统，致力于推动 RISC-V 与人工智能计算生态发展，促进 AI 计算机和 AI 机器人等应用创新。
+
+---
+
 ### 按任务查找软件与源码
 
 | 入口 | 可以在这里找到 |
@@ -40,17 +46,6 @@
 | [K1/K3 上游支持进展](zh/tasks/upstream-source.md) | 查看 Linux、U-Boot、OpenSBI 和编译器项目的 K1/K3 支持状态与详情。 |
 
 [浏览 spacemit-com 全部公开仓库](https://github.com/orgs/spacemit-com/repositories) · [浏览 spacemit-robotics 项目仓库](https://github.com/orgs/spacemit-robotics/repositories)
-
----
-
-### 关于进迭时空
-
-进迭时空成立于 2021 年 11 月，是一家基于 RISC-V 架构研发人工智能处理器的公司。我们自主研发全栈核心技术，提供终端 AI CPU、云端 AI CPU 和云端推理系统等芯片产品与计算系统，致力于推动 RISC-V 与人工智能计算生态发展，促进 AI 计算机和 AI 机器人等应用创新。
-
-> **上游优先**
-> 我们积极参与 Linux、U-Boot、OpenSBI 和编译器等基础开源项目。K1/K3 的支持范围按项目和组件持续推进。
-
-查看[K1/K3 上游支持进展](zh/tasks/upstream-source.md)，了解状态、补丁和项目详情。
 
 ---
 
