@@ -1,26 +1,20 @@
-# AI 模型推理与开发工具
+# AI 模型示例与推理工具
 
-从 Model Zoo 选择视觉或语言模型示例。需要集成到自己的程序时，可以查阅 AI SDK 指南，或进入 ONNX Runtime、llama.cpp 等项目的源码仓库。
+## 运行模型与集成应用
 
-## 从这里开始
+第一次在进迭平台上跑模型，先从视觉或大语言模型示例开始。把模型接入自己的应用时，可参考 [AI SDK 开发指南](https://github.com/spacemit-com/docs-ai/blob/main/zh/application_tools/ai-sdk.md)。
 
-- [AI SDK 开发指南](https://github.com/spacemit-com/docs-ai/blob/main/zh/application_tools/ai-sdk.md)
-- [Model Zoo 模型与测试方法](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/modelzoo.md)
-- [AI Gateway Service](https://github.com/spacemit-com/ai-gateway)
+| 你想做什么 | 项目仓库 |
+| --- | --- |
+| 在开发板上试跑目标检测、图像分割等视觉示例 | [model-zoo-vision](https://github.com/spacemit-com/model-zoo-vision) |
+| 在 C++ 应用中调用大语言模型，实现对话或流式输出 | [model-zoo-llm](https://github.com/spacemit-com/model-zoo-llm) |
+| 通过 HTTP 或 WebSocket 调用模型服务 | [ai-gateway](https://github.com/spacemit-com/ai-gateway) |
+| 查找 AI SDK 包含的组件及其源码仓库 | [ai-sdk](https://github.com/spacemit-com/ai-sdk) |
 
-选择模型、设备与 Bianbu/BSP 版本后，再确认组件适用范围。
+## 适配推理引擎与优化算子
 
-## 直达项目仓库
-
-| 你要找什么 | 项目入口 | 说明 |
-| --- | --- | --- |
-| SDK 组件清单 | [spacemit-com/ai-sdk](https://github.com/spacemit-com/ai-sdk) | 查看 AI SDK 聚合的组件与子模块 |
-| 视觉模型示例 | [spacemit-com/model-zoo-vision](https://github.com/spacemit-com/model-zoo-vision) | 查找视觉任务、模型和示例 |
-| 大语言模型示例 | [spacemit-com/model-zoo-llm](https://github.com/spacemit-com/model-zoo-llm) | 查找 LLM 相关模型与示例 |
-| ONNX Runtime | [spacemit-com/onnxruntime](https://github.com/spacemit-com/onnxruntime) | 运行时与 SpacemiT EP 相关代码 |
-| llama.cpp | [spacemit-com/llama.cpp](https://github.com/spacemit-com/llama.cpp) | RISC-V CPU/IME 相关项目代码 |
-| Triton CPU backend | [spacemit-com/spine-triton](https://github.com/spacemit-com/spine-triton) | Triton 后端及相关性能分析入口 |
-
-模型或组件的适用芯片、版本和运行结果以项目文档及发布信息为准。平台级推荐版本尚未确认的条目应在此标注为待确认。
-
-[返回中文首页](../../README_zh.md) · [使用 AI 应用](ai-applications.md)
+| 你想做什么 | 项目仓库 |
+| --- | --- |
+| 排查 ONNX 模型的算子支持问题，查看 SpacemiT 执行提供程序（EP）的实现 | [onnxruntime](https://github.com/spacemit-com/onnxruntime) |
+| 查看 llama.cpp 在 RISC-V CPU 上的推理实现，定位进迭 IME 加速代码 | [llama.cpp](https://github.com/spacemit-com/llama.cpp) |
+| 为 RISC-V CPU 编写 Triton 算子，分析和优化算子性能 | [spine-triton](https://github.com/spacemit-com/spine-triton) |
