@@ -29,14 +29,28 @@
 
 ---
 
+### 按任务查找软件与源码
+
+| 入口 | 可以在这里找到 |
+| --- | --- |
+| [AI Agent 应用与参考方案](zh/tasks/ai-applications.md) | 从 BiBit 与 Bianbu Agentic 开始，查找本地 AI 应用、AI NAS、AI Lab、多路音视频方案和第三方 Agent 部署指南。 |
+| [AI Robot 示例与 ROS 2 软件包](zh/tasks/robot-development.md) | 按机型找 Reachy Mini、Linksee、Go2、G1、灵龙和 LeRobot 方案；按功能查 ROS 2 软件包与 Robot SDK 组件。 |
+| [AI 模型示例与推理工具](zh/tasks/ai-development.md) | 运行模型、在应用中集成模型服务，或进入推理引擎与算子开发。 |
+| [K1/K3 开发板系统与内核](zh/tasks/platform-integration.md) | 查找 Bianbu、Buildroot、BSP 配套清单及开发板内核源码。 |
+| [K1/K3 上游支持进展](zh/tasks/upstream-source.md) | 查看 Linux、U-Boot、OpenSBI 和编译器项目的 K1/K3 支持状态与详情。 |
+
+[浏览 spacemit-com 全部公开仓库](https://github.com/orgs/spacemit-com/repositories) · [浏览 spacemit-robotics 项目仓库](https://github.com/orgs/spacemit-robotics/repositories)
+
+---
+
 ### 关于进迭时空
 
 进迭时空成立于 2021 年 11 月，是一家基于 RISC-V 架构研发人工智能处理器的公司。我们自主研发全栈核心技术，提供终端 AI CPU、云端 AI CPU 和云端推理系统等芯片产品与计算系统，致力于推动 RISC-V 与人工智能计算生态发展，促进 AI 计算机和 AI 机器人等应用创新。
 
 > **上游优先**
-> 我们积极参与基础开源项目。K1 和 K3 均已获得主线 Linux、标准 GCC、LLVM 和 Binutils 支持。Debian、Ubuntu 和 Fedora 的标准发行版软件包可直接使用。
+> 我们积极参与 Linux、U-Boot、OpenSBI 和编译器等基础开源项目。K1/K3 的支持范围按项目和组件持续推进。
 
-查看 K1/K3 上游支持和开源项目状态，请参阅[进迭时空开源上游项目总览](https://github.com/spacemit-com/.github/blob/main/profile/tasks/upstream-summary.md)。
+查看[K1/K3 上游支持进展](zh/tasks/upstream-source.md)，了解状态、补丁和项目详情。
 
 ---
 
@@ -48,48 +62,32 @@
 
 ### 🚀 Agent Computer（AI 智能体计算机）
 
-Agent Computer 是面向边缘设备的开放式 AI 计算平台，为开发者提供统一软件栈，使 AI 智能体能够理解语言、视觉、音频及周围环境，并在本地设备上运行。
+Agent Computer 面向本地运行 AI 智能体与 AI 应用，为开发者提供端侧计算平台和软件基础。
 
-**当前可用资源：**
-- **端侧 AI 基础**：[使用 AI SDK 构建和部署边缘 AI 应用](https://github.com/spacemit-com/ai-sdk)
-- **会议与翻译助手**：[构建注重隐私的会议和实时翻译助手](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/yumeet.md)
-- **文档转 Markdown**：[将复杂文档转换为结构清晰的 Markdown](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/file2md.md)
-- **多通道语音识别**：[使用端侧模型处理和转写多个并发音频流](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/multi_stream_asr.md)
+**从这里开始：**
+- **开发 Agent OS 与桌面智能体**：Bianbu Agentic、BiBit。
+- **使用本地 AI 应用**：与会、知了、见智、File2MD、AI NAS 和 AI Lab。
+- **探索更多方案**：多路视频分析、多路语音识别及第三方 Agent 部署指南。
 
-👉 **[浏览 AI Agent 项目仓库](https://github.com/spacemit-com)**
+👉 **[查看 AI Agent 应用与参考方案 →](zh/tasks/ai-applications.md)**
 
 </td>
 <td width="50%" valign="top">
 
 ### 🦾 AI Robot（AI 机器人）
 
-面向 RISC-V 机器人的可复用软件基础。SpacemiT Robot SDK 提供完整机器人软件栈，涵盖系统服务、外设驱动、多媒体加速、端侧 AI，以及用于感知、SLAM、导航、规划和控制的 ROS 2 软件包。
+从具体机型的机器人应用和参考方案，到 ROS 2 软件包与 Robot SDK 组件，可按机型或开发功能查找入口。
 
-**开箱能力：**
-- **模仿学习与操作**：直接运行 ACT、SmolVLA 等行为克隆策略。
-- **人形与四足机器人控制**：低延迟强化学习全身控制策略。
-- **空间自主能力**：实时视觉惯性 SLAM、点云处理和端侧路径规划。
-- **仿真到实机**：支持从 MuJoCo 物理仿真过渡到 K3 裸机运行。
+**资源覆盖：**
+- **机器人方案**：Reachy Mini、Linksee、Go2、G1、灵龙和 LeRobot 等。
+- **AI 机器人应用**：AI Cubpet、Dice Arena、Omni Agent 和 RiVision。
+- **软件组件**：视觉感知、SLAM、导航规划、控制、传感器、仿真、图传与语音集成。
 
-👉 **[浏览机器人演示与 SDK](https://github.com/spacemit-robotics)**
+👉 **[查看 AI Robot 示例与 ROS 2 软件包 →](zh/tasks/robot-development.md)**
 
 </td>
 </tr>
 </table>
-
----
-
-### 按任务查找软件与源码
-
-| 入口 | 可以在这里找到 |
-| --- | --- |
-| [AI Agent 应用（会议助手、AI NAS）](zh/tasks/ai-applications.md) | 在 K3 Bianbu 上安装「与会」、查看 AI NAS 参考方案，或查找数字人口型组件。 |
-| [AI Robot 开发（Go2 示例、ROS 2）](zh/tasks/robot-development.md) | 查找 Go2 和无人机示例、机械臂参考方案，以及 Robot SDK 中的 ROS 2 软件包。 |
-| [AI 模型推理与开发工具](zh/tasks/ai-development.md) | 查找视觉与语言模型示例、AI SDK 指南、ONNX Runtime、llama.cpp 和 Triton。 |
-| [K1/K3 开发板系统与内核](zh/tasks/platform-integration.md) | 查找 Bianbu、Buildroot 指南、BSP 配套清单和开发板对应的内核源码。 |
-| [K1/K3 上游支持进展](zh/tasks/upstream-source.md) | 查看 Linux、U-Boot、OpenSBI 和编译器项目对 K1/K3 的合入与评审进展。 |
-
-[浏览 spacemit-com 全部公开仓库](https://github.com/orgs/spacemit-com/repositories) · [浏览 spacemit-robotics 项目仓库](https://github.com/orgs/spacemit-robotics/repositories)
 
 ---
 
@@ -115,4 +113,3 @@ Agent Computer 是面向边缘设备的开放式 AI 计算平台，为开发者�
 [官方网站](https://www.spacemit.com) · [产品文档](https://www.spacemit.com/community/document) · [选购硬件](https://shop.spacemit.com) · [开发者社区](https://forum.spacemit.com)
 
 </div>
-
