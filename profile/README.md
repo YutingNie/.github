@@ -43,7 +43,7 @@ Founded in November 2021, SpacemiT develops AI processors based on the RISC-V ar
 | [AI Robot examples and ROS 2 packages](tasks/robot-development.md) | Find Reachy Mini, Linksee, Go2, G1, LingLong and LeRobot examples by robot model, then browse ROS 2 packages and Robot SDK components by function. |
 | [AI model examples and inference tools](tasks/ai-development.md) | Run models, integrate model services into an application, or develop inference engines and kernels. |
 | [K1/K3 board software and kernels](tasks/platform-integration.md) | Find Bianbu, Buildroot, BSP manifests and board-specific kernel source. |
-| [K1/K3 upstream support](tasks/upstream-source.md) | Check K1/K3 support status and details for Linux, U-Boot, OpenSBI and compiler projects. |
+| [K1/K3 upstream support](tasks/upstream-summary.md) | Check K1/K3 support status and details for Linux, U-Boot, OpenSBI and compiler projects. |
 
 [Browse all public spacemit-com repositories](https://github.com/orgs/spacemit-com/repositories) · [Browse spacemit-robotics repositories](https://github.com/orgs/spacemit-robotics/repositories)
 
