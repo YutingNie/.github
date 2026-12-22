@@ -1,6 +1,6 @@
 # AI Robot 示例与 ROS 2 软件包
 
-按机型找可参考的机器人方案，或按功能查 ROS 2 软件包和 Robot SDK 组件。安装前先确认板型、Bianbu 和 ROS 2 版本。
+按机型查找可参考的机器人方案，或按功能查找 ROS 2 软件包和 Robot SDK 组件。安装前，请先确认目标板型、Bianbu 版本和 ROS 2 版本。
 
 [K1 ROS 2 安装指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.1_OS_Preparation/6.1.2_ROS2_Installation.md) · [K3 ROS 2 安装指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.6-ROS2/6.6.1-ROS2-INSTALL.md) · [Robot SDK 清单](https://github.com/spacemit-robotics/manifest)
 
@@ -11,7 +11,7 @@
 | Reachy Mini | K3 CoM260 桌面机器人，视觉跟随和语音交互 | [方案](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.1-%E6%A1%8C%E9%9D%A2%E6%9C%BA%E5%99%A8%E4%BA%BAReachy-mini.md) · [源码](https://github.com/spacemit-robotics/reachy_mini) |
 | Linksee | K3 ROS 2 轮式机器人，底盘集成、建图和深度视觉抓取 | [方案](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.2-%E8%BD%AE%E5%BC%8F%E6%9C%BA%E5%99%A8%E4%BA%BALinksee.md) · [源码](https://github.com/spacemit-robotics/linksee) |
 | Unitree Go2 | K3 四足机器人应用，含板型配置和部署文档 | [方案](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.6-%E5%9B%9B%E8%B6%B3%E6%9C%BA%E5%99%A8%E4%BA%BAUnitree-Go2.md) · [源码](https://github.com/spacemit-robotics/unitree-go2) |
-| Unitree G1 | K3 人形机器人仿真与实机部署，具体策略适用范围见仓库 | [实机部署](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.4-%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/3.4.10-G1%E5%AE%9E%E6%9C%BA%E9%83%A8%E7%BD%B2.md) · [源码](https://github.com/spacemit-robotics/humanoid_unitree_g1) |
+| Unitree G1 | K3 人形机器人仿真与实机部署，具体策略的适用范围以仓库说明为准 | [实机部署](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.4-%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/3.4.10-G1%E5%AE%9E%E6%9C%BA%E9%83%A8%E7%BD%B2.md) · [源码](https://github.com/spacemit-robotics/humanoid_unitree_g1) |
 | 灵龙 L1 | K3 人形机器人，提供 MuJoCo 仿真与实机后端 | [实机部署](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.4-%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/3.4.9-%E7%81%B5%E9%BE%99%E5%AE%9E%E6%9C%BA%E9%83%A8%E7%BD%B2.md) · [源码](https://github.com/spacemit-robotics/humanoid_linglong) |
 | LeRobot | K3 机械臂训练、推理、ONNX 部署与任务示例 | [方案](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/index.md) · [lerobot_app](https://github.com/spacemit-robotics/lerobot_app) · [leisaac](https://github.com/spacemit-robotics/leisaac) |
 | WHEELTEC 轮式机器人 | K1 适配案例 | [方案](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.4_WHEELTEC-robot-adaptation/1_adaptation-for-WHEELTEC-robot.md) |
@@ -20,7 +20,7 @@
 
 [Unitree R1](https://github.com/spacemit-robotics/humanoid_unitree_r1) · [Unitree H1-2](https://github.com/spacemit-robotics/humanoid_unitree_h1_2) · [Unitree Go1](https://github.com/spacemit-robotics/humanoid_unitree_go1) · [青龙](https://github.com/spacemit-robotics/humanoid_qinglong) · [天工](https://github.com/spacemit-robotics/humanoid_tiangong)
 
-共享人形控制层和机型配套清单见[humanoid_common](https://github.com/spacemit-robotics/humanoid_common) · [机型清单](https://github.com/spacemit-robotics/manifest/blob/main/application/humanoid.xml)。
+共享人形控制层和机型配套清单请参阅 [humanoid_common](https://github.com/spacemit-robotics/humanoid_common) · [机型清单](https://github.com/spacemit-robotics/manifest/blob/main/application/humanoid.xml)。
 
 ## 按任务找参考应用
 
@@ -51,3 +51,4 @@
 [进迭时空文档中心](https://www.spacemit.com/community/document) · [浏览 spacemit-robotics 公开仓库](https://github.com/orgs/spacemit-robotics/repositories)
 
 [返回进迭时空首页](../../README_zh.md)
+
