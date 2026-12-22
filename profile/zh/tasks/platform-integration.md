@@ -1,6 +1,6 @@
 # K1/K3 开发板系统与内核
 
-安装系统先看 Bianbu 文档。构建系统或修改驱动时，先确认板型和 BSP 版本，再从配套清单找到 Buildroot 和内核源码。
+安装系统时先查看 Bianbu 文档。构建系统或修改驱动时，先确认板型和 BSP 版本，再从配套清单中查找 Buildroot 和内核源码。
 
 ## 从这里开始
 
@@ -9,7 +9,7 @@
 - [BSP 配套源码清单](https://github.com/spacemit-com/manifests)
 - [Bianbu 系统文档](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/index.md)
 
-先确定目标芯片、板型及 BSP 版本，再用对应 manifest 选择组件版本。
+先确定目标芯片、板型及 BSP 版本，然后用对应的 manifest 选择组件版本。
 
 ## 直达项目仓库
 
@@ -22,6 +22,7 @@
 | Bianbu 系统资料 | [spacemit-com/docs-bianbu](https://github.com/spacemit-com/docs-bianbu) | 安装、使用与开发文档 |
 | OpenHarmony 系统资料 | [spacemit-com/docs-openharmony](https://github.com/spacemit-com/docs-openharmony) | 按芯片和系统版本查阅指南 |
 
-Linux、固件和镜像的推荐版本及适用板型必须与发布资料核对后再标注。
+Linux、固件和镜像的推荐版本及适用板型，请以发布资料中的说明为准。
 
 [返回中文首页](../../README_zh.md) · [上游项目与源码](upstream-source.md)
+
